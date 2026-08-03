@@ -1,0 +1,9 @@
+{
+  "name": "brickchain-ledger",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/demo.js",
+    "test": "node --test"
+  }
+}
